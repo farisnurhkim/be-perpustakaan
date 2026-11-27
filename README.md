@@ -7,10 +7,17 @@ Aplikasi web untuk mengelola sistem perpustakaan, mencakup fitur peminjaman dan 
 ## 🧭 Deskripsi Proyek
 
 Proyek ini terdiri dari dua bagian utama:
-- **Frontend:** Dibangun menggunakan [Next.js](https://nextjs.org/) untuk tampilan antarmuka pengguna.
-- **Backend:** Menggunakan [Express.js](https://expressjs.com/) sebagai REST API untuk mengelola data buku, anggota, dan transaksi.
+- **Frontend:** Dibangun menggunakan [Next.js](https://nextjs.org/) untuk tampilan antarmuka pengguna — lihat repository [fe-perpustakaan](https://github.com/farisnurhkim/fe-perpustakaan).
+- **Backend:** Menggunakan [Express.js](https://expressjs.com/) sebagai REST API untuk mengelola data buku, anggota, dan transaksi — repository saat ini ([be-perpustakaan](https://github.com/farisnurhkim/be-perpustakaan)).
 
 Tujuannya adalah untuk mempermudah pengelolaan sistem perpustakaan secara digital, baik untuk pustakawan maupun pengguna.
+
+---
+
+## 🔗 Repository Terkait
+
+- **Frontend (Next.js):** https://github.com/farisnurhkim/fe-perpustakaan
+- **Backend (Express.js):** https://github.com/farisnurhkim/be-perpustakaan (repository ini)
 
 ---
 
@@ -32,7 +39,7 @@ Lalu jalankan perintah berikut di terminal:
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/username/my-awesome-project.git
+git clone https://github.com/farisnurhkim/be-perpustakaan.git
 
 # 2. Masuk ke folder proyek
 cd be-perpustakaan
@@ -42,3 +49,4 @@ npm install
 
 # 4. Running program
 npm run dev
+```
